@@ -1,4 +1,4 @@
-# 
+# best VMware Workstation para PC plugins é o melhor VMware Workstation para PC plugins com compartilhamento de area de transferencia e suporte a arrastar e soltar. Seguro,
 
 
 
